@@ -1,0 +1,14 @@
+<!-- dsh:filesystem-index:v1 -->
+# AGENTS.md — Projects/homelab-mcp/
+
+> Generated tree map, depth 2/5. Local hand-written AGENTS.md/CLAUDE.md wins; this file is an index, not machine policy.
+
+## Purpose
+Dependency-free stdio MCP server (node server.mjs) exposing homelab archive/forensics inventory tools.
+
+## Start here
+- `AGENTS.md`
+- `README.md`
+- `package.json`
+
+## Subdirectories (0)

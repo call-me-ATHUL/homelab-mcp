@@ -1,0 +1,9 @@
+{
+  "name": "@local/homelab-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local forensics MCP server: archive inventory, credential hygiene, git inventory, public GitHub lookups, recovery guidance.",
+  "files": ["cordis.patch.yml", "server.mjs"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

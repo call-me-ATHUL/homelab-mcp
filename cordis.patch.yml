@@ -1,0 +1,10 @@
+- insert:
+    - id: homelab-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: homelab
+        transport: stdio
+        command: node
+        args: ['/home/athul/Projects/homelab-mcp/server.mjs']
+        failOnStartupError: false
+        toolCallTimeoutMs: 60000
