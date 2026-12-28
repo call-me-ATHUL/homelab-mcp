@@ -12,3 +12,5 @@ Dependency-free stdio MCP server (node server.mjs) exposing homelab archive/fore
 - `package.json`
 
 ## Subdirectories (0)
+## Not indexed (generated/dependency/private)
+- `.git/`
